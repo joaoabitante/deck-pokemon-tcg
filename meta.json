@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:50:21.144Z",
+ "updated": "2026-12-07T22:48:24.890Z",
  "source": "Limitless TCG",
  "sourceUrl": "https://limitlesstcg.com/decks",
  "format": "TEF-DLR",
@@ -11,13 +11,13 @@
    ],
    "deckUrl": "https://limitlesstcg.com/decks/284",
    "name": "Dragapult ex",
-   "points": 2032,
-   "share": "34.52%",
+   "points": 2914,
+   "share": "33.02%",
    "reference": {
-    "url": "https://limitlesstcg.com/decks/list/29519",
+    "url": "https://limitlesstcg.com/decks/list/30015",
     "title": "Dragapult",
-    "tournament": "LAIC",
-    "player": "Ted Tobyn",
+    "tournament": "Chiba",
+    "player": "Rafael Masuko",
     "cards": [
      {
       "category": "Pokémon",
@@ -42,17 +42,17 @@
      },
      {
       "category": "Pokémon",
-      "set": "TWM",
-      "number": "95",
-      "qty": 2,
-      "name": "Munkidori"
-     },
-     {
-      "category": "Pokémon",
       "set": "ASC",
       "number": "16",
       "qty": 2,
       "name": "Budew"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "95",
+      "qty": 2,
+      "name": "Munkidori"
      },
      {
       "category": "Pokémon",
@@ -77,17 +77,17 @@
      },
      {
       "category": "Pokémon",
-      "set": "ASC",
-      "number": "142",
-      "qty": 1,
-      "name": "Fezandipiti ex"
-     },
-     {
-      "category": "Pokémon",
       "set": "POR",
       "number": "62",
       "qty": 1,
       "name": "Meowth ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "ASC",
+      "number": "142",
+      "qty": 1,
+      "name": "Fezandipiti ex"
      },
      {
       "category": "Trainer",
@@ -126,6 +126,13 @@
      },
      {
       "category": "Trainer",
+      "set": "TEF",
+      "number": "144",
+      "qty": 4,
+      "name": "Buddy-Buddy Poffin"
+     },
+     {
+      "category": "Trainer",
       "set": "POR",
       "number": "81",
       "qty": 4,
@@ -140,24 +147,17 @@
      },
      {
       "category": "Trainer",
-      "set": "TEF",
-      "number": "144",
-      "qty": 4,
-      "name": "Buddy-Buddy Poffin"
+      "set": "MEG",
+      "number": "131",
+      "qty": 3,
+      "name": "Ultra Ball"
      },
      {
       "category": "Trainer",
       "set": "ASC",
       "number": "196",
-      "qty": 3,
+      "qty": 2,
       "name": "Night Stretcher"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "131",
-      "qty": 3,
-      "name": "Ultra Ball"
      },
      {
       "category": "Trainer",
@@ -191,7 +191,7 @@
       "category": "Energy",
       "set": "MEE",
       "number": "15",
-      "qty": 2,
+      "qty": 3,
       "name": "Darkness Energy"
      }
     ]
@@ -205,13 +205,13 @@
    ],
    "deckUrl": "https://limitlesstcg.com/decks/339",
    "name": "Basic Box",
-   "points": 641,
-   "share": "10.89%",
+   "points": 1044,
+   "share": "11.83%",
    "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31580",
+    "url": "https://limitlesstcg.com/decks/list/32026",
     "title": "Basic Box",
-    "tournament": "LAIC",
-    "player": "Manuele Tartaglia",
+    "tournament": "Chiba",
+    "player": "Evan Kirkpatrick",
     "cards": [
      {
       "category": "Pokémon",
@@ -226,13 +226,6 @@
       "number": "62",
       "qty": 3,
       "name": "Meowth ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "25",
-      "qty": 2,
-      "name": "Teal Mask Ogerpon ex"
      },
      {
       "category": "Pokémon",
@@ -251,9 +244,9 @@
      {
       "category": "Pokémon",
       "set": "TWM",
-      "number": "64",
-      "qty": 1,
-      "name": "Wellspring Mask Ogerpon ex"
+      "number": "25",
+      "qty": 2,
+      "name": "Teal Mask Ogerpon ex"
      },
      {
       "category": "Pokémon",
@@ -264,10 +257,10 @@
      },
      {
       "category": "Pokémon",
-      "set": "ASC",
-      "number": "142",
+      "set": "SSP",
+      "number": "111",
       "qty": 1,
-      "name": "Fezandipiti ex"
+      "name": "Passimian"
      },
      {
       "category": "Pokémon",
@@ -278,10 +271,24 @@
      },
      {
       "category": "Pokémon",
-      "set": "SSP",
-      "number": "111",
+      "set": "TWM",
+      "number": "64",
       "qty": 1,
-      "name": "Passimian"
+      "name": "Wellspring Mask Ogerpon ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TEF",
+      "number": "123",
+      "qty": 1,
+      "name": "Raging Bolt ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "ASC",
+      "number": "142",
+      "qty": 1,
+      "name": "Fezandipiti ex"
      },
      {
       "category": "Pokémon",
@@ -289,13 +296,6 @@
       "number": "88",
       "qty": 1,
       "name": "Talonflame ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "PFL",
-      "number": "14",
-      "qty": 1,
-      "name": "Moltres"
      },
      {
       "category": "Trainer",
@@ -306,17 +306,17 @@
      },
      {
       "category": "Trainer",
-      "set": "MEG",
-      "number": "114",
-      "qty": 3,
-      "name": "Boss's Orders"
-     },
-     {
-      "category": "Trainer",
       "set": "SSP",
       "number": "170",
       "qty": 2,
       "name": "Cyrano"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "114",
+      "qty": 2,
+      "name": "Boss's Orders"
      },
      {
       "category": "Trainer",
@@ -355,6 +355,13 @@
      },
      {
       "category": "Trainer",
+      "set": "SCR",
+      "number": "135",
+      "qty": 1,
+      "name": "Glass Trumpet"
+     },
+     {
+      "category": "Trainer",
       "set": "TWM",
       "number": "165",
       "qty": 1,
@@ -364,36 +371,43 @@
       "category": "Trainer",
       "set": "JTG",
       "number": "151",
-      "qty": 2,
+      "qty": 1,
       "name": "Lillie's Pearl"
      },
      {
       "category": "Trainer",
       "set": "SCR",
       "number": "131",
-      "qty": 4,
+      "qty": 3,
       "name": "Area Zero Underdepths"
      },
      {
       "category": "Energy",
       "set": "MEE",
       "number": "9",
-      "qty": 5,
+      "qty": 6,
       "name": "Grass Energy"
-     },
-     {
-      "category": "Energy",
-      "set": "ASC",
-      "number": "216",
-      "qty": 3,
-      "name": "Prism Energy"
      },
      {
       "category": "Energy",
       "set": "MEE",
       "number": "13",
-      "qty": 2,
+      "qty": 3,
       "name": "Psychic Energy"
+     },
+     {
+      "category": "Energy",
+      "set": "MEE",
+      "number": "14",
+      "qty": 2,
+      "name": "Fighting Energy"
+     },
+     {
+      "category": "Energy",
+      "set": "MEE",
+      "number": "12",
+      "qty": 2,
+      "name": "Lightning Energy"
      },
      {
       "category": "Energy",
@@ -401,13 +415,6 @@
       "number": "11",
       "qty": 1,
       "name": "Water Energy"
-     },
-     {
-      "category": "Energy",
-      "set": "MEE",
-      "number": "14",
-      "qty": 1,
-      "name": "Fighting Energy"
      }
     ]
    }
@@ -419,19 +426,19 @@
    ],
    "deckUrl": "https://limitlesstcg.com/decks/322",
    "name": "Slowking Seek Inspiration",
-   "points": 510,
-   "share": "8.66%",
+   "points": 654,
+   "share": "7.41%",
    "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31414",
+    "url": "https://limitlesstcg.com/decks/list/32031",
     "title": "Slowking",
-    "tournament": "LAIC",
-    "player": "Leander Andreichuk",
+    "tournament": "Chiba",
+    "player": "Richard Anderson",
     "cards": [
      {
       "category": "Pokémon",
       "set": "SCR",
       "number": "57",
-      "qty": 4,
+      "qty": 3,
       "name": "Slowpoke"
      },
      {
@@ -471,17 +478,24 @@
      },
      {
       "category": "Pokémon",
-      "set": "DRI",
-      "number": "78",
+      "set": "PBL",
+      "number": "41",
       "qty": 1,
-      "name": "Zeraora"
+      "name": "Annihilape"
      },
      {
       "category": "Pokémon",
       "set": "POR",
-      "number": "62",
+      "number": "52",
       "qty": 1,
-      "name": "Meowth ex"
+      "name": "Drapion"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "95",
+      "qty": 1,
+      "name": "Munkidori"
      },
      {
       "category": "Pokémon",
@@ -492,24 +506,31 @@
      },
      {
       "category": "Pokémon",
+      "set": "POR",
+      "number": "62",
+      "qty": 1,
+      "name": "Meowth ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "DRI",
+      "number": "78",
+      "qty": 1,
+      "name": "Zeraora"
+     },
+     {
+      "category": "Pokémon",
+      "set": "30C",
+      "number": "66",
+      "qty": 1,
+      "name": "Mew ex"
+     },
+     {
+      "category": "Pokémon",
       "set": "ASC",
       "number": "142",
       "qty": 1,
       "name": "Fezandipiti ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "SSP",
-      "number": "100",
-      "qty": 1,
-      "name": "Annihilape"
-     },
-     {
-      "category": "Trainer",
-      "set": "TEF",
-      "number": "145",
-      "qty": 4,
-      "name": "Ciphermaniac's Codebreaking"
      },
      {
       "category": "Trainer",
@@ -520,17 +541,17 @@
      },
      {
       "category": "Trainer",
-      "set": "SSP",
-      "number": "187",
-      "qty": 1,
-      "name": "Surfer"
+      "set": "TEF",
+      "number": "145",
+      "qty": 3,
+      "name": "Ciphermaniac's Codebreaking"
      },
      {
       "category": "Trainer",
-      "set": "POR",
-      "number": "81",
-      "qty": 4,
-      "name": "Poké Pad"
+      "set": "SCR",
+      "number": "133",
+      "qty": 1,
+      "name": "Crispin"
      },
      {
       "category": "Trainer",
@@ -541,31 +562,24 @@
      },
      {
       "category": "Trainer",
-      "set": "PFL",
-      "number": "94",
-      "qty": 4,
-      "name": "Wondrous Patch"
-     },
-     {
-      "category": "Trainer",
-      "set": "TWM",
-      "number": "163",
-      "qty": 1,
-      "name": "Secret Box"
+      "set": "POR",
+      "number": "81",
+      "qty": 3,
+      "name": "Poké Pad"
      },
      {
       "category": "Trainer",
       "set": "ASC",
       "number": "196",
-      "qty": 1,
+      "qty": 3,
       "name": "Night Stretcher"
      },
      {
       "category": "Trainer",
-      "set": "DRI",
-      "number": "168",
-      "qty": 1,
-      "name": "Sacred Ash"
+      "set": "PFL",
+      "number": "94",
+      "qty": 3,
+      "name": "Wondrous Patch"
      },
      {
       "category": "Trainer",
@@ -573,6 +587,13 @@
       "number": "130",
       "qty": 1,
       "name": "Switch"
+     },
+     {
+      "category": "Trainer",
+      "set": "TWM",
+      "number": "163",
+      "qty": 1,
+      "name": "Secret Box"
      },
      {
       "category": "Trainer",
@@ -590,13 +611,6 @@
      },
      {
       "category": "Energy",
-      "set": "MEE",
-      "number": "13",
-      "qty": 4,
-      "name": "Psychic Energy"
-     },
-     {
-      "category": "Energy",
       "set": "POR",
       "number": "88",
       "qty": 4,
@@ -604,9 +618,23 @@
      },
      {
       "category": "Energy",
+      "set": "MEE",
+      "number": "13",
+      "qty": 3,
+      "name": "Psychic Energy"
+     },
+     {
+      "category": "Energy",
+      "set": "MEE",
+      "number": "15",
+      "qty": 2,
+      "name": "Darkness Energy"
+     },
+     {
+      "category": "Energy",
       "set": "TWM",
       "number": "166",
-      "qty": 2,
+      "qty": 1,
       "name": "Boomerang Energy"
      }
     ]
@@ -619,13 +647,13 @@
    ],
    "deckUrl": "https://limitlesstcg.com/decks/320",
    "name": "N's Zoroark ex",
-   "points": 395,
-   "share": "6.71%",
+   "points": 638,
+   "share": "7.23%",
    "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31744",
+    "url": "https://limitlesstcg.com/decks/list/32027",
     "title": "N's Zoroark",
-    "tournament": "LAIC",
-    "player": "Alejandro Alonso-Clark",
+    "tournament": "Chiba",
+    "player": "Kurt Raymond",
     "cards": [
      {
       "category": "Pokémon",
@@ -643,13 +671,6 @@
      },
      {
       "category": "Pokémon",
-      "set": "ASC",
-      "number": "155",
-      "qty": 2,
-      "name": "N's Zekrom"
-     },
-     {
-      "category": "Pokémon",
       "set": "TWM",
       "number": "95",
       "qty": 2,
@@ -657,10 +678,17 @@
      },
      {
       "category": "Pokémon",
+      "set": "SFA",
+      "number": "39",
+      "qty": 2,
+      "name": "Pecharunt ex"
+     },
+     {
+      "category": "Pokémon",
       "set": "ASC",
-      "number": "16",
-      "qty": 1,
-      "name": "Budew"
+      "number": "155",
+      "qty": 2,
+      "name": "N's Zekrom"
      },
      {
       "category": "Pokémon",
@@ -671,13 +699,6 @@
      },
      {
       "category": "Pokémon",
-      "set": "SFA",
-      "number": "39",
-      "qty": 1,
-      "name": "Pecharunt ex"
-     },
-     {
-      "category": "Pokémon",
       "set": "POR",
       "number": "62",
       "qty": 1,
@@ -685,10 +706,10 @@
      },
      {
       "category": "Pokémon",
-      "set": "JTG",
-      "number": "116",
+      "set": "ASC",
+      "number": "16",
       "qty": 1,
-      "name": "N's Reshiram"
+      "name": "Budew"
      },
      {
       "category": "Trainer",
@@ -706,17 +727,10 @@
      },
      {
       "category": "Trainer",
-      "set": "SSP",
-      "number": "170",
-      "qty": 2,
-      "name": "Cyrano"
-     },
-     {
-      "category": "Trainer",
-      "set": "POR",
-      "number": "76",
+      "set": "PRE",
+      "number": "112",
       "qty": 1,
-      "name": "Judge"
+      "name": "Janine's Secret Art"
      },
      {
       "category": "Trainer",
@@ -727,17 +741,24 @@
      },
      {
       "category": "Trainer",
-      "set": "PRE",
-      "number": "112",
+      "set": "POR",
+      "number": "76",
       "qty": 1,
-      "name": "Janine's Secret Art"
+      "name": "Judge"
      },
      {
       "category": "Trainer",
-      "set": "TEF",
-      "number": "144",
+      "set": "SSP",
+      "number": "170",
+      "qty": 1,
+      "name": "Cyrano"
+     },
+     {
+      "category": "Trainer",
+      "set": "JTG",
+      "number": "153",
       "qty": 4,
-      "name": "Buddy-Buddy Poffin"
+      "name": "N's PP Up"
      },
      {
       "category": "Trainer",
@@ -748,10 +769,10 @@
      },
      {
       "category": "Trainer",
-      "set": "JTG",
-      "number": "153",
-      "qty": 3,
-      "name": "N's PP Up"
+      "set": "TEF",
+      "number": "144",
+      "qty": 4,
+      "name": "Buddy-Buddy Poffin"
      },
      {
       "category": "Trainer",
@@ -769,17 +790,17 @@
      },
      {
       "category": "Trainer",
-      "set": "CRI",
-      "number": "82",
-      "qty": 1,
-      "name": "Special Red Card"
-     },
-     {
-      "category": "Trainer",
       "set": "TWM",
       "number": "163",
       "qty": 1,
       "name": "Secret Box"
+     },
+     {
+      "category": "Trainer",
+      "set": "CRI",
+      "number": "82",
+      "qty": 1,
+      "name": "Special Red Card"
      },
      {
       "category": "Trainer",
@@ -826,13 +847,13 @@
    ],
    "deckUrl": "https://limitlesstcg.com/decks/376",
    "name": "Mega Excadrill ex",
-   "points": 382,
-   "share": "6.49%",
+   "points": 559,
+   "share": "6.33%",
    "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31712",
+    "url": "https://limitlesstcg.com/decks/list/32030",
     "title": "Mega Excadrill",
-    "tournament": "LAIC",
-    "player": "Dennis Glath",
+    "tournament": "Chiba",
+    "player": "Shashi Naraine",
     "cards": [
      {
       "category": "Pokémon",
@@ -852,14 +873,14 @@
       "category": "Pokémon",
       "set": "CRI",
       "number": "61",
-      "qty": 1,
+      "qty": 2,
       "name": "Metagross"
      },
      {
       "category": "Pokémon",
       "set": "PBL",
       "number": "46",
-      "qty": 3,
+      "qty": 2,
       "name": "Drilbur"
      },
      {
@@ -871,6 +892,13 @@
      },
      {
       "category": "Pokémon",
+      "set": "ASC",
+      "number": "142",
+      "qty": 2,
+      "name": "Fezandipiti ex"
+     },
+     {
+      "category": "Pokémon",
       "set": "BLK",
       "number": "67",
       "qty": 2,
@@ -878,24 +906,10 @@
      },
      {
       "category": "Pokémon",
-      "set": "ASC",
-      "number": "142",
+      "set": "DRI",
+      "number": "10",
       "qty": 1,
-      "name": "Fezandipiti ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "POR",
-      "number": "55",
-      "qty": 1,
-      "name": "Mega Skarmory ex"
-     },
-     {
-      "category": "Trainer",
-      "set": "POR",
-      "number": "76",
-      "qty": 4,
-      "name": "Judge"
+      "name": "Shaymin"
      },
      {
       "category": "Trainer",
@@ -906,6 +920,13 @@
      },
      {
       "category": "Trainer",
+      "set": "MEG",
+      "number": "114",
+      "qty": 3,
+      "name": "Boss's Orders"
+     },
+     {
+      "category": "Trainer",
       "set": "JTG",
       "number": "146",
       "qty": 2,
@@ -913,38 +934,31 @@
      },
      {
       "category": "Trainer",
-      "set": "TWM",
-      "number": "154",
-      "qty": 1,
-      "name": "Kieran"
+      "set": "DRI",
+      "number": "178",
+      "qty": 4,
+      "name": "Team Rocket's Transceiver"
+     },
+     {
+      "category": "Trainer",
+      "set": "CRI",
+      "number": "82",
+      "qty": 3,
+      "name": "Special Red Card"
      },
      {
       "category": "Trainer",
       "set": "SVI",
       "number": "186",
-      "qty": 4,
+      "qty": 2,
       "name": "Pokégear 3.0"
      },
      {
       "category": "Trainer",
       "set": "TEF",
       "number": "144",
-      "qty": 4,
+      "qty": 1,
       "name": "Buddy-Buddy Poffin"
-     },
-     {
-      "category": "Trainer",
-      "set": "DRI",
-      "number": "164",
-      "qty": 1,
-      "name": "Energy Recycler"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "130",
-      "qty": 1,
-      "name": "Switch"
      },
      {
       "category": "Trainer",
@@ -955,17 +969,31 @@
      },
      {
       "category": "Trainer",
-      "set": "PFL",
-      "number": "91",
+      "set": "DRI",
+      "number": "164",
       "qty": 1,
-      "name": "Jumbo Ice Cream"
+      "name": "Energy Recycler"
      },
      {
       "category": "Trainer",
       "set": "DRI",
       "number": "180",
-      "qty": 3,
+      "qty": 2,
       "name": "Team Rocket's Watchtower"
+     },
+     {
+      "category": "Trainer",
+      "set": "TWM",
+      "number": "153",
+      "qty": 1,
+      "name": "Jamming Tower"
+     },
+     {
+      "category": "Trainer",
+      "set": "SSP",
+      "number": "177",
+      "qty": 1,
+      "name": "Gravity Mountain"
      },
      {
       "category": "Energy",
@@ -980,17 +1008,182 @@
   {
    "rank": 6,
    "icons": [
+    "https://r2.limitlesstcg.net/pokemon/gen9/hydrapple.png"
+   ],
+   "deckUrl": "https://limitlesstcg.com/decks/352",
+   "name": "Hydrapple ex",
+   "points": 489,
+   "share": "5.54%",
+   "reference": {
+    "url": "https://limitlesstcg.com/decks/list/32034",
+    "title": "Hydrapple",
+    "tournament": "Chiba",
+    "player": "Sebastian Lashmet",
+    "cards": [
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "25",
+      "qty": 4,
+      "name": "Teal Mask Ogerpon ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "17",
+      "qty": 2,
+      "name": "Applin"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "18",
+      "qty": 2,
+      "name": "Dipplin"
+     },
+     {
+      "category": "Pokémon",
+      "set": "SCR",
+      "number": "14",
+      "qty": 2,
+      "name": "Hydrapple ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "ASC",
+      "number": "8",
+      "qty": 2,
+      "name": "Chikorita"
+     },
+     {
+      "category": "Pokémon",
+      "set": "MEG",
+      "number": "9",
+      "qty": 2,
+      "name": "Bayleef"
+     },
+     {
+      "category": "Pokémon",
+      "set": "MEG",
+      "number": "10",
+      "qty": 2,
+      "name": "Meganium"
+     },
+     {
+      "category": "Pokémon",
+      "set": "MEG",
+      "number": "12",
+      "qty": 2,
+      "name": "Celebi"
+     },
+     {
+      "category": "Pokémon",
+      "set": "ASC",
+      "number": "142",
+      "qty": 1,
+      "name": "Fezandipiti ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "POR",
+      "number": "62",
+      "qty": 1,
+      "name": "Meowth ex"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "119",
+      "qty": 4,
+      "name": "Lillie's Determination"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "114",
+      "qty": 3,
+      "name": "Boss's Orders"
+     },
+     {
+      "category": "Trainer",
+      "set": "POR",
+      "number": "76",
+      "qty": 1,
+      "name": "Judge"
+     },
+     {
+      "category": "Trainer",
+      "set": "JTG",
+      "number": "149",
+      "qty": 1,
+      "name": "Iris's Fighting Spirit"
+     },
+     {
+      "category": "Trainer",
+      "set": "TWM",
+      "number": "143",
+      "qty": 4,
+      "name": "Bug Catching Set"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "131",
+      "qty": 3,
+      "name": "Ultra Ball"
+     },
+     {
+      "category": "Trainer",
+      "set": "ASC",
+      "number": "196",
+      "qty": 3,
+      "name": "Night Stretcher"
+     },
+     {
+      "category": "Trainer",
+      "set": "SSP",
+      "number": "189",
+      "qty": 1,
+      "name": "Tera Orb"
+     },
+     {
+      "category": "Trainer",
+      "set": "TWM",
+      "number": "165",
+      "qty": 1,
+      "name": "Unfair Stamp"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "117",
+      "qty": 3,
+      "name": "Forest of Vitality"
+     },
+     {
+      "category": "Energy",
+      "set": "MEE",
+      "number": "9",
+      "qty": 16,
+      "name": "Grass Energy"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 7,
+   "icons": [
     "https://r2.limitlesstcg.net/pokemon/gen9/crustle.png"
    ],
    "deckUrl": "https://limitlesstcg.com/decks/341",
    "name": "Crustle Mysterious Rock Inn",
-   "points": 316,
-   "share": "5.37%",
+   "points": 436,
+   "share": "4.94%",
    "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31745",
+    "url": "https://limitlesstcg.com/decks/list/32042",
     "title": "Crustle",
-    "tournament": "LAIC",
-    "player": "Kian Blount",
+    "tournament": "Chiba",
+    "player": "Ethan Hegyi",
     "cards": [
      {
       "category": "Pokémon",
@@ -1045,7 +1238,7 @@
       "category": "Trainer",
       "set": "WHT",
       "number": "84",
-      "qty": 2,
+      "qty": 3,
       "name": "Hilda"
      },
      {
@@ -1064,13 +1257,6 @@
      },
      {
       "category": "Trainer",
-      "set": "SVI",
-      "number": "186",
-      "qty": 4,
-      "name": "Pokégear 3.0"
-     },
-     {
-      "category": "Trainer",
       "set": "PFL",
       "number": "91",
       "qty": 4,
@@ -1085,9 +1271,16 @@
      },
      {
       "category": "Trainer",
+      "set": "SVI",
+      "number": "186",
+      "qty": 2,
+      "name": "Pokégear 3.0"
+     },
+     {
+      "category": "Trainer",
       "set": "TEF",
       "number": "144",
-      "qty": 1,
+      "qty": 2,
       "name": "Buddy-Buddy Poffin"
      },
      {
@@ -1120,17 +1313,10 @@
      },
      {
       "category": "Trainer",
-      "set": "POR",
-      "number": "77",
+      "set": "CRI",
+      "number": "80",
       "qty": 1,
-      "name": "Lumiose City"
-     },
-     {
-      "category": "Trainer",
-      "set": "DRI",
-      "number": "173",
-      "qty": 1,
-      "name": "Team Rocket's Factory"
+      "name": "Prism Tower"
      },
      {
       "category": "Trainer",
@@ -1140,11 +1326,11 @@
       "name": "Festival Grounds"
      },
      {
-      "category": "Energy",
+      "category": "Trainer",
       "set": "POR",
-      "number": "86",
-      "qty": 4,
-      "name": "Growing Grass Energy"
+      "number": "77",
+      "qty": 1,
+      "name": "Lumiose City"
      },
      {
       "category": "Energy",
@@ -1159,199 +1345,13 @@
       "number": "159",
       "qty": 4,
       "name": "Spiky Energy"
-     }
-    ]
-   }
-  },
-  {
-   "rank": 6,
-   "icons": [
-    "https://r2.limitlesstcg.net/pokemon/gen9/hydrapple.png"
-   ],
-   "deckUrl": "https://limitlesstcg.com/decks/352",
-   "name": "Hydrapple ex",
-   "points": 316,
-   "share": "5.37%",
-   "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31716",
-    "title": "Hydrapple",
-    "tournament": "LAIC",
-    "player": "Achille Poupard",
-    "cards": [
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "25",
-      "qty": 4,
-      "name": "Teal Mask Ogerpon ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "ASC",
-      "number": "8",
-      "qty": 2,
-      "name": "Chikorita"
-     },
-     {
-      "category": "Pokémon",
-      "set": "MEG",
-      "number": "9",
-      "qty": 2,
-      "name": "Bayleef"
-     },
-     {
-      "category": "Pokémon",
-      "set": "MEG",
-      "number": "10",
-      "qty": 2,
-      "name": "Meganium"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "17",
-      "qty": 2,
-      "name": "Applin"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "18",
-      "qty": 2,
-      "name": "Dipplin"
-     },
-     {
-      "category": "Pokémon",
-      "set": "SCR",
-      "number": "14",
-      "qty": 2,
-      "name": "Hydrapple ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "POR",
-      "number": "62",
-      "qty": 2,
-      "name": "Meowth ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "SFA",
-      "number": "6",
-      "qty": 1,
-      "name": "Tapu Bulu"
-     },
-     {
-      "category": "Pokémon",
-      "set": "MEG",
-      "number": "12",
-      "qty": 1,
-      "name": "Celebi"
-     },
-     {
-      "category": "Pokémon",
-      "set": "ASC",
-      "number": "142",
-      "qty": 1,
-      "name": "Fezandipiti ex"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "119",
-      "qty": 4,
-      "name": "Lillie's Determination"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "114",
-      "qty": 2,
-      "name": "Boss's Orders"
-     },
-     {
-      "category": "Trainer",
-      "set": "POR",
-      "number": "76",
-      "qty": 1,
-      "name": "Judge"
-     },
-     {
-      "category": "Trainer",
-      "set": "TWM",
-      "number": "155",
-      "qty": 1,
-      "name": "Lana's Aid"
-     },
-     {
-      "category": "Trainer",
-      "set": "DRI",
-      "number": "176",
-      "qty": 1,
-      "name": "Team Rocket's Petrel"
-     },
-     {
-      "category": "Trainer",
-      "set": "SCR",
-      "number": "132",
-      "qty": 1,
-      "name": "Briar"
-     },
-     {
-      "category": "Trainer",
-      "set": "TWM",
-      "number": "143",
-      "qty": 4,
-      "name": "Bug Catching Set"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "131",
-      "qty": 4,
-      "name": "Ultra Ball"
-     },
-     {
-      "category": "Trainer",
-      "set": "ASC",
-      "number": "196",
-      "qty": 2,
-      "name": "Night Stretcher"
-     },
-     {
-      "category": "Trainer",
-      "set": "POR",
-      "number": "81",
-      "qty": 1,
-      "name": "Poké Pad"
-     },
-     {
-      "category": "Trainer",
-      "set": "SVI",
-      "number": "171",
-      "qty": 1,
-      "name": "Energy Retrieval"
-     },
-     {
-      "category": "Trainer",
-      "set": "TWM",
-      "number": "165",
-      "qty": 1,
-      "name": "Unfair Stamp"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "117",
-      "qty": 3,
-      "name": "Forest of Vitality"
      },
      {
       "category": "Energy",
-      "set": "MEE",
-      "number": "9",
-      "qty": 13,
-      "name": "Grass Energy"
+      "set": "POR",
+      "number": "86",
+      "qty": 4,
+      "name": "Growing Grass Energy"
      }
     ]
    }
@@ -1359,219 +1359,39 @@
   {
    "rank": 8,
    "icons": [
-    "https://r2.limitlesstcg.net/pokemon/gen9/dipplin.png",
-    "https://r2.limitlesstcg.net/pokemon/gen9/thwackey.png"
-   ],
-   "deckUrl": "https://limitlesstcg.com/decks/336",
-   "name": "Festival Lead",
-   "points": 242,
-   "share": "4.11%",
-   "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31719",
-    "title": "Seaking Festival Lead",
-    "tournament": "LAIC",
-    "player": "Vo Nguyen",
-    "cards": [
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "14",
-      "qty": 4,
-      "name": "Grookey"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "15",
-      "qty": 4,
-      "name": "Thwackey"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "44",
-      "qty": 3,
-      "name": "Goldeen"
-     },
-     {
-      "category": "Pokémon",
-      "set": "PBL",
-      "number": "13",
-      "qty": 1,
-      "name": "Goldeen"
-     },
-     {
-      "category": "Pokémon",
-      "set": "PRE",
-      "number": "21",
-      "qty": 3,
-      "name": "Seaking"
-     },
-     {
-      "category": "Pokémon",
-      "set": "SCR",
-      "number": "12",
-      "qty": 1,
-      "name": "Applin"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "126",
-      "qty": 1,
-      "name": "Applin"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "18",
-      "qty": 1,
-      "name": "Dipplin"
-     },
-     {
-      "category": "Pokémon",
-      "set": "ASC",
-      "number": "39",
-      "qty": 1,
-      "name": "Psyduck"
-     },
-     {
-      "category": "Pokémon",
-      "set": "DRI",
-      "number": "10",
-      "qty": 1,
-      "name": "Shaymin"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "119",
-      "qty": 4,
-      "name": "Lillie's Determination"
-     },
-     {
-      "category": "Trainer",
-      "set": "PBL",
-      "number": "77",
-      "qty": 3,
-      "name": "Gladion's Final Battle"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "114",
-      "qty": 1,
-      "name": "Boss's Orders"
-     },
-     {
-      "category": "Trainer",
-      "set": "TEF",
-      "number": "144",
-      "qty": 4,
-      "name": "Buddy-Buddy Poffin"
-     },
-     {
-      "category": "Trainer",
-      "set": "POR",
-      "number": "81",
-      "qty": 4,
-      "name": "Poké Pad"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "131",
-      "qty": 4,
-      "name": "Ultra Ball"
-     },
-     {
-      "category": "Trainer",
-      "set": "TWM",
-      "number": "163",
-      "qty": 1,
-      "name": "Secret Box"
-     },
-     {
-      "category": "Trainer",
-      "set": "ASC",
-      "number": "212",
-      "qty": 1,
-      "name": "Tool Scrapper"
-     },
-     {
-      "category": "Trainer",
-      "set": "DRI",
-      "number": "168",
-      "qty": 1,
-      "name": "Sacred Ash"
-     },
-     {
-      "category": "Trainer",
-      "set": "ASC",
-      "number": "196",
-      "qty": 1,
-      "name": "Night Stretcher"
-     },
-     {
-      "category": "Trainer",
-      "set": "WHT",
-      "number": "80",
-      "qty": 3,
-      "name": "Brave Bangle"
-     },
-     {
-      "category": "Trainer",
-      "set": "ASC",
-      "number": "181",
-      "qty": 3,
-      "name": "Air Balloon"
-     },
-     {
-      "category": "Trainer",
-      "set": "TWM",
-      "number": "149",
-      "qty": 4,
-      "name": "Festival Grounds"
-     },
-     {
-      "category": "Energy",
-      "set": "TEF",
-      "number": "161",
-      "qty": 4,
-      "name": "Mist Energy"
-     },
-     {
-      "category": "Energy",
-      "set": "MEE",
-      "number": "9",
-      "qty": 1,
-      "name": "Grass Energy"
-     },
-     {
-      "category": "Energy",
-      "set": "POR",
-      "number": "86",
-      "qty": 1,
-      "name": "Growing Grass Energy"
-     }
-    ]
-   }
-  },
-  {
-   "rank": 9,
-   "icons": [
     "https://r2.limitlesstcg.net/pokemon/gen9/alakazam.png"
    ],
    "deckUrl": "https://limitlesstcg.com/decks/350",
    "name": "Alakazam Powerful Hand",
-   "points": 181,
-   "share": "3.08%",
+   "points": 366,
+   "share": "4.15%",
    "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31711",
-    "title": "Alakazam Dudunsparce",
-    "tournament": "LAIC",
-    "player": "Daniel Powell",
+    "url": "https://limitlesstcg.com/decks/list/29493",
+    "title": "Alakazam Dusknoir",
+    "tournament": "Chiba",
+    "player": "Tomasz Chałupka",
     "cards": [
+     {
+      "category": "Pokémon",
+      "set": "PRE",
+      "number": "35",
+      "qty": 4,
+      "name": "Duskull"
+     },
+     {
+      "category": "Pokémon",
+      "set": "PRE",
+      "number": "36",
+      "qty": 2,
+      "name": "Dusclops"
+     },
+     {
+      "category": "Pokémon",
+      "set": "PRE",
+      "number": "37",
+      "qty": 2,
+      "name": "Dusknoir"
+     },
      {
       "category": "Pokémon",
       "set": "MEG",
@@ -1602,38 +1422,17 @@
      },
      {
       "category": "Pokémon",
-      "set": "JTG",
-      "number": "120",
-      "qty": 3,
-      "name": "Dunsparce"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TEF",
-      "number": "129",
+      "set": "ASC",
+      "number": "16",
       "qty": 2,
-      "name": "Dudunsparce"
+      "name": "Budew"
      },
      {
       "category": "Pokémon",
-      "set": "BLK",
-      "number": "40",
+      "set": "DRI",
+      "number": "10",
       "qty": 1,
-      "name": "Elgyem"
-     },
-     {
-      "category": "Pokémon",
-      "set": "SFA",
-      "number": "40",
-      "qty": 1,
-      "name": "Genesect"
-     },
-     {
-      "category": "Pokémon",
-      "set": "JTG",
-      "number": "56",
-      "qty": 1,
-      "name": "Lillie's Clefairy ex"
+      "name": "Shaymin"
      },
      {
       "category": "Pokémon",
@@ -1643,11 +1442,11 @@
       "name": "Fezandipiti ex"
      },
      {
-      "category": "Pokémon",
-      "set": "DRI",
-      "number": "10",
-      "qty": 1,
-      "name": "Shaymin"
+      "category": "Trainer",
+      "set": "WHT",
+      "number": "84",
+      "qty": 4,
+      "name": "Hilda"
      },
      {
       "category": "Trainer",
@@ -1658,10 +1457,183 @@
      },
      {
       "category": "Trainer",
-      "set": "WHT",
-      "number": "84",
+      "set": "PBL",
+      "number": "78",
       "qty": 3,
-      "name": "Hilda"
+      "name": "Gwynn"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "114",
+      "qty": 1,
+      "name": "Boss's Orders"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "125",
+      "qty": 4,
+      "name": "Rare Candy"
+     },
+     {
+      "category": "Trainer",
+      "set": "POR",
+      "number": "81",
+      "qty": 4,
+      "name": "Poké Pad"
+     },
+     {
+      "category": "Trainer",
+      "set": "TEF",
+      "number": "144",
+      "qty": 3,
+      "name": "Buddy-Buddy Poffin"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "128",
+      "qty": 3,
+      "name": "Strange Timepiece"
+     },
+     {
+      "category": "Trainer",
+      "set": "CRI",
+      "number": "82",
+      "qty": 2,
+      "name": "Special Red Card"
+     },
+     {
+      "category": "Trainer",
+      "set": "ASC",
+      "number": "196",
+      "qty": 2,
+      "name": "Night Stretcher"
+     },
+     {
+      "category": "Trainer",
+      "set": "DRI",
+      "number": "168",
+      "qty": 1,
+      "name": "Sacred Ash"
+     },
+     {
+      "category": "Trainer",
+      "set": "TEF",
+      "number": "157",
+      "qty": 1,
+      "name": "Prime Catcher"
+     },
+     {
+      "category": "Energy",
+      "set": "POR",
+      "number": "88",
+      "qty": 4,
+      "name": "Telepathic Psychic Energy"
+     },
+     {
+      "category": "Energy",
+      "set": "MEE",
+      "number": "13",
+      "qty": 1,
+      "name": "Psychic Energy"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 9,
+   "icons": [
+    "https://r2.limitlesstcg.net/pokemon/gen9/dipplin.png",
+    "https://r2.limitlesstcg.net/pokemon/gen9/thwackey.png"
+   ],
+   "deckUrl": "https://limitlesstcg.com/decks/336",
+   "name": "Festival Lead",
+   "points": 294,
+   "share": "3.33%",
+   "reference": {
+    "url": "https://limitlesstcg.com/decks/list/32058",
+    "title": "Festival Lead",
+    "tournament": "Chiba",
+    "player": "Jacob Lee",
+    "cards": [
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "17",
+      "qty": 2,
+      "name": "Applin"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "126",
+      "qty": 2,
+      "name": "Applin"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "18",
+      "qty": 3,
+      "name": "Dipplin"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "14",
+      "qty": 3,
+      "name": "Grookey"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "15",
+      "qty": 4,
+      "name": "Thwackey"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "44",
+      "qty": 2,
+      "name": "Goldeen"
+     },
+     {
+      "category": "Pokémon",
+      "set": "PRE",
+      "number": "21",
+      "qty": 1,
+      "name": "Seaking"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TEF",
+      "number": "23",
+      "qty": 1,
+      "name": "Rellor"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TEF",
+      "number": "24",
+      "qty": 1,
+      "name": "Rabsca"
+     },
+     {
+      "category": "Pokémon",
+      "set": "DRI",
+      "number": "10",
+      "qty": 1,
+      "name": "Shaymin"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "119",
+      "qty": 4,
+      "name": "Lillie's Determination"
      },
      {
       "category": "Trainer",
@@ -1669,6 +1641,27 @@
       "number": "114",
       "qty": 2,
       "name": "Boss's Orders"
+     },
+     {
+      "category": "Trainer",
+      "set": "PBL",
+      "number": "77",
+      "qty": 2,
+      "name": "Gladion's Final Battle"
+     },
+     {
+      "category": "Trainer",
+      "set": "TWM",
+      "number": "154",
+      "qty": 1,
+      "name": "Kieran"
+     },
+     {
+      "category": "Trainer",
+      "set": "TWM",
+      "number": "155",
+      "qty": 1,
+      "name": "Lana's Aid"
      },
      {
       "category": "Trainer",
@@ -1687,93 +1680,79 @@
      {
       "category": "Trainer",
       "set": "MEG",
-      "number": "125",
-      "qty": 2,
-      "name": "Rare Candy"
-     },
-     {
-      "category": "Trainer",
-      "set": "PFL",
-      "number": "94",
-      "qty": 2,
-      "name": "Wondrous Patch"
-     },
-     {
-      "category": "Trainer",
-      "set": "DRI",
-      "number": "168",
-      "qty": 1,
-      "name": "Sacred Ash"
+      "number": "131",
+      "qty": 3,
+      "name": "Ultra Ball"
      },
      {
       "category": "Trainer",
       "set": "ASC",
       "number": "196",
-      "qty": 1,
+      "qty": 2,
       "name": "Night Stretcher"
      },
      {
       "category": "Trainer",
-      "set": "CRI",
-      "number": "82",
+      "set": "MEG",
+      "number": "130",
       "qty": 1,
-      "name": "Special Red Card"
-     },
-     {
-      "category": "Trainer",
-      "set": "JTG",
-      "number": "151",
-      "qty": 2,
-      "name": "Lillie's Pearl"
-     },
-     {
-      "category": "Trainer",
-      "set": "TWM",
-      "number": "150",
-      "qty": 1,
-      "name": "Handheld Fan"
+      "name": "Switch"
      },
      {
       "category": "Trainer",
       "set": "ASC",
-      "number": "197",
-      "qty": 3,
-      "name": "Nighttime Mine"
+      "number": "212",
+      "qty": 1,
+      "name": "Tool Scrapper"
      },
      {
       "category": "Trainer",
-      "set": "PFL",
-      "number": "85",
+      "set": "TWM",
+      "number": "163",
       "qty": 1,
-      "name": "Battle Cage"
+      "name": "Secret Box"
+     },
+     {
+      "category": "Trainer",
+      "set": "ASC",
+      "number": "181",
+      "qty": 2,
+      "name": "Air Balloon"
+     },
+     {
+      "category": "Trainer",
+      "set": "WHT",
+      "number": "80",
+      "qty": 2,
+      "name": "Brave Bangle"
+     },
+     {
+      "category": "Trainer",
+      "set": "TWM",
+      "number": "149",
+      "qty": 4,
+      "name": "Festival Grounds"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "117",
+      "qty": 1,
+      "name": "Forest of Vitality"
      },
      {
       "category": "Energy",
       "set": "POR",
-      "number": "88",
-      "qty": 4,
-      "name": "Telepathic Psychic Energy"
+      "number": "86",
+      "qty": 3,
+      "name": "Growing Grass Energy"
      },
      {
       "category": "Energy",
       "set": "MEE",
-      "number": "13",
+      "number": "9",
       "qty": 2,
-      "name": "Psychic Energy"
-     },
-     {
-      "category": "Energy",
-      "set": "SSP",
-      "number": "191",
-      "qty": 1,
-      "name": "Enriching Energy"
-     },
-     {
-      "category": "Energy",
-      "set": "TEF",
-      "number": "161",
-      "qty": 1,
-      "name": "Mist Energy"
+      "name": "Grass Energy"
      }
     ]
    }
@@ -1785,13 +1764,13 @@
    ],
    "deckUrl": "https://limitlesstcg.com/decks/377",
    "name": "Mega Rayquaza ex",
-   "points": 131,
-   "share": "2.23%",
+   "points": 196,
+   "share": "2.22%",
    "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31723",
+    "url": "https://limitlesstcg.com/decks/list/32032",
     "title": "Mega Rayquaza",
-    "tournament": "LAIC",
-    "player": "Celso Bispo",
+    "tournament": "Chiba",
+    "player": "Maxwell Wyatt",
     "cards": [
      {
       "category": "Pokémon",
@@ -1832,8 +1811,15 @@
       "category": "Pokémon",
       "set": "POR",
       "number": "62",
-      "qty": 1,
+      "qty": 2,
       "name": "Meowth ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "ASC",
+      "number": "142",
+      "qty": 1,
+      "name": "Fezandipiti ex"
      },
      {
       "category": "Pokémon",
@@ -1843,11 +1829,11 @@
       "name": "Iron Thorns ex"
      },
      {
-      "category": "Pokémon",
-      "set": "ASC",
-      "number": "142",
-      "qty": 1,
-      "name": "Fezandipiti ex"
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "114",
+      "qty": 3,
+      "name": "Boss's Orders"
      },
      {
       "category": "Trainer",
@@ -1860,8 +1846,15 @@
       "category": "Trainer",
       "set": "SCR",
       "number": "133",
-      "qty": 3,
+      "qty": 2,
       "name": "Crispin"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "119",
+      "qty": 2,
+      "name": "Lillie's Determination"
      },
      {
       "category": "Trainer",
@@ -1873,30 +1866,9 @@
      {
       "category": "Trainer",
       "set": "MEG",
-      "number": "114",
-      "qty": 2,
-      "name": "Boss's Orders"
-     },
-     {
-      "category": "Trainer",
-      "set": "CRI",
-      "number": "76",
-      "qty": 1,
-      "name": "AZ's Tranquility"
-     },
-     {
-      "category": "Trainer",
-      "set": "TEF",
-      "number": "145",
-      "qty": 1,
-      "name": "Ciphermaniac's Codebreaking"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "119",
-      "qty": 1,
-      "name": "Lillie's Determination"
+      "number": "115",
+      "qty": 4,
+      "name": "Energy Switch"
      },
      {
       "category": "Trainer",
@@ -1907,13 +1879,6 @@
      },
      {
       "category": "Trainer",
-      "set": "MEG",
-      "number": "115",
-      "qty": 4,
-      "name": "Energy Switch"
-     },
-     {
-      "category": "Trainer",
       "set": "DLR",
       "number": "90",
       "qty": 1,
@@ -1921,17 +1886,10 @@
      },
      {
       "category": "Trainer",
-      "set": "TWM",
-      "number": "165",
+      "set": "PFL",
+      "number": "86",
       "qty": 1,
-      "name": "Unfair Stamp"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "130",
-      "qty": 1,
-      "name": "Switch"
+      "name": "Blowtorch"
      },
      {
       "category": "Trainer",
@@ -1942,10 +1900,17 @@
      },
      {
       "category": "Trainer",
-      "set": "PFL",
-      "number": "86",
+      "set": "MEG",
+      "number": "130",
       "qty": 1,
-      "name": "Blowtorch"
+      "name": "Switch"
+     },
+     {
+      "category": "Trainer",
+      "set": "TEF",
+      "number": "152",
+      "qty": 1,
+      "name": "Hero's Cape"
      },
      {
       "category": "Trainer",
@@ -1965,14 +1930,14 @@
       "category": "Energy",
       "set": "MEE",
       "number": "10",
-      "qty": 9,
+      "qty": 10,
       "name": "Fire Energy"
      },
      {
       "category": "Energy",
       "set": "MEE",
       "number": "12",
-      "qty": 6,
+      "qty": 5,
       "name": "Lightning Energy"
      }
     ]
@@ -1981,211 +1946,17 @@
   {
    "rank": 11,
    "icons": [
-    "https://r2.limitlesstcg.net/pokemon/gen9/dhelmise.png",
-    "https://r2.limitlesstcg.net/pokemon/gen9/banette.png"
-   ],
-   "deckUrl": "https://limitlesstcg.com/decks/374",
-   "name": "Dhelmise Hide n' Sneak",
-   "points": 94,
-   "share": "1.60%",
-   "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31743",
-    "title": "Dhelmise",
-    "tournament": "LAIC",
-    "player": "Emanuel da Silva",
-    "cards": [
-     {
-      "category": "Pokémon",
-      "set": "PBL",
-      "number": "33",
-      "qty": 4,
-      "name": "Shuppet"
-     },
-     {
-      "category": "Pokémon",
-      "set": "PBL",
-      "number": "34",
-      "qty": 4,
-      "name": "Banette"
-     },
-     {
-      "category": "Pokémon",
-      "set": "PBL",
-      "number": "39",
-      "qty": 4,
-      "name": "Dhelmise"
-     },
-     {
-      "category": "Pokémon",
-      "set": "JTG",
-      "number": "120",
-      "qty": 2,
-      "name": "Dunsparce"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TEF",
-      "number": "129",
-      "qty": 2,
-      "name": "Dudunsparce"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "128",
-      "qty": 2,
-      "name": "Dreepy"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "129",
-      "qty": 2,
-      "name": "Drakloak"
-     },
-     {
-      "category": "Pokémon",
-      "set": "DRI",
-      "number": "10",
-      "qty": 1,
-      "name": "Shaymin"
-     },
-     {
-      "category": "Pokémon",
-      "set": "ASC",
-      "number": "142",
-      "qty": 1,
-      "name": "Fezandipiti ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "JTG",
-      "number": "56",
-      "qty": 1,
-      "name": "Lillie's Clefairy ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "SSP",
-      "number": "76",
-      "qty": 1,
-      "name": "Latias ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "141",
-      "qty": 1,
-      "name": "Bloodmoon Ursaluna ex"
-     },
-     {
-      "category": "Trainer",
-      "set": "PBL",
-      "number": "78",
-      "qty": 4,
-      "name": "Gwynn"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "114",
-      "qty": 3,
-      "name": "Boss's Orders"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "119",
-      "qty": 3,
-      "name": "Lillie's Determination"
-     },
-     {
-      "category": "Trainer",
-      "set": "JTG",
-      "number": "143",
-      "qty": 2,
-      "name": "Black Belt's Training"
-     },
-     {
-      "category": "Trainer",
-      "set": "POR",
-      "number": "79",
-      "qty": 2,
-      "name": "Naveen"
-     },
-     {
-      "category": "Trainer",
-      "set": "TWM",
-      "number": "155",
-      "qty": 1,
-      "name": "Lana's Aid"
-     },
-     {
-      "category": "Trainer",
-      "set": "POR",
-      "number": "81",
-      "qty": 4,
-      "name": "Poké Pad"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "131",
-      "qty": 4,
-      "name": "Ultra Ball"
-     },
-     {
-      "category": "Trainer",
-      "set": "TEF",
-      "number": "157",
-      "qty": 1,
-      "name": "Prime Catcher"
-     },
-     {
-      "category": "Trainer",
-      "set": "ASC",
-      "number": "196",
-      "qty": 1,
-      "name": "Night Stretcher"
-     },
-     {
-      "category": "Trainer",
-      "set": "CRI",
-      "number": "80",
-      "qty": 3,
-      "name": "Prism Tower"
-     },
-     {
-      "category": "Energy",
-      "set": "POR",
-      "number": "88",
-      "qty": 4,
-      "name": "Telepathic Psychic Energy"
-     },
-     {
-      "category": "Energy",
-      "set": "MEE",
-      "number": "13",
-      "qty": 3,
-      "name": "Psychic Energy"
-     }
-    ]
-   }
-  },
-  {
-   "rank": 12,
-   "icons": [
     "https://r2.limitlesstcg.net/pokemon/gen9/lucario-mega.png"
    ],
    "deckUrl": "https://limitlesstcg.com/decks/345",
    "name": "Mega Lucario ex",
-   "points": 93,
-   "share": "1.58%",
+   "points": 156,
+   "share": "1.77%",
    "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31710",
+    "url": "https://limitlesstcg.com/decks/list/32054",
     "title": "Lucario Hariyama",
-    "tournament": "LAIC",
-    "player": "Julian Patz",
+    "tournament": "Chiba",
+    "player": "Joseph Bjerg",
     "cards": [
      {
       "category": "Pokémon",
@@ -2204,13 +1975,6 @@
      {
       "category": "Pokémon",
       "set": "MEG",
-      "number": "75",
-      "qty": 3,
-      "name": "Solrock"
-     },
-     {
-      "category": "Pokémon",
-      "set": "MEG",
       "number": "72",
       "qty": 2,
       "name": "Makuhita"
@@ -2225,9 +1989,23 @@
      {
       "category": "Pokémon",
       "set": "MEG",
+      "number": "75",
+      "qty": 2,
+      "name": "Solrock"
+     },
+     {
+      "category": "Pokémon",
+      "set": "MEG",
       "number": "74",
       "qty": 2,
       "name": "Lunatone"
+     },
+     {
+      "category": "Pokémon",
+      "set": "SFA",
+      "number": "40",
+      "qty": 1,
+      "name": "Genesect"
      },
      {
       "category": "Pokémon",
@@ -2266,17 +2044,17 @@
      },
      {
       "category": "Trainer",
-      "set": "TEF",
-      "number": "145",
-      "qty": 1,
-      "name": "Ciphermaniac's Codebreaking"
-     },
-     {
-      "category": "Trainer",
       "set": "MEG",
       "number": "132",
       "qty": 1,
       "name": "Wally's Compassion"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "116",
+      "qty": 4,
+      "name": "Fighting Gong"
      },
      {
       "category": "Trainer",
@@ -2291,13 +2069,6 @@
       "number": "131",
       "qty": 4,
       "name": "Ultra Ball"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "116",
-      "qty": 4,
-      "name": "Fighting Gong"
      },
      {
       "category": "Trainer",
@@ -2324,7 +2095,7 @@
       "category": "Trainer",
       "set": "ASC",
       "number": "181",
-      "qty": 2,
+      "qty": 3,
       "name": "Air Balloon"
      },
      {
@@ -2345,6 +2116,186 @@
    }
   },
   {
+   "rank": 12,
+   "icons": [
+    "https://r2.limitlesstcg.net/pokemon/gen9/dhelmise.png",
+    "https://r2.limitlesstcg.net/pokemon/gen9/banette.png"
+   ],
+   "deckUrl": "https://limitlesstcg.com/decks/374",
+   "name": "Dhelmise Hide n' Sneak",
+   "points": 154,
+   "share": "1.74%",
+   "reference": {
+    "url": "https://limitlesstcg.com/decks/list/32045",
+    "title": "Dhelmise",
+    "tournament": "Chiba",
+    "player": "Benjamin Ruan",
+    "cards": [
+     {
+      "category": "Pokémon",
+      "set": "PBL",
+      "number": "5",
+      "qty": 4,
+      "name": "Poltchageist"
+     },
+     {
+      "category": "Pokémon",
+      "set": "PBL",
+      "number": "6",
+      "qty": 2,
+      "name": "Sinistcha"
+     },
+     {
+      "category": "Pokémon",
+      "set": "PBL",
+      "number": "39",
+      "qty": 4,
+      "name": "Dhelmise"
+     },
+     {
+      "category": "Pokémon",
+      "set": "PBL",
+      "number": "33",
+      "qty": 3,
+      "name": "Shuppet"
+     },
+     {
+      "category": "Pokémon",
+      "set": "PBL",
+      "number": "34",
+      "qty": 3,
+      "name": "Banette"
+     },
+     {
+      "category": "Pokémon",
+      "set": "JTG",
+      "number": "120",
+      "qty": 2,
+      "name": "Dunsparce"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TEF",
+      "number": "129",
+      "qty": 2,
+      "name": "Dudunsparce"
+     },
+     {
+      "category": "Pokémon",
+      "set": "JTG",
+      "number": "121",
+      "qty": 1,
+      "name": "Dudunsparce ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "JTG",
+      "number": "56",
+      "qty": 2,
+      "name": "Lillie's Clefairy ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "SSP",
+      "number": "76",
+      "qty": 1,
+      "name": "Latias ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "141",
+      "qty": 1,
+      "name": "Bloodmoon Ursaluna ex"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "119",
+      "qty": 4,
+      "name": "Lillie's Determination"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "114",
+      "qty": 3,
+      "name": "Boss's Orders"
+     },
+     {
+      "category": "Trainer",
+      "set": "TEF",
+      "number": "147",
+      "qty": 3,
+      "name": "Explorer's Guidance"
+     },
+     {
+      "category": "Trainer",
+      "set": "PBL",
+      "number": "78",
+      "qty": 3,
+      "name": "Gwynn"
+     },
+     {
+      "category": "Trainer",
+      "set": "POR",
+      "number": "81",
+      "qty": 4,
+      "name": "Poké Pad"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "131",
+      "qty": 4,
+      "name": "Ultra Ball"
+     },
+     {
+      "category": "Trainer",
+      "set": "ASC",
+      "number": "196",
+      "qty": 3,
+      "name": "Night Stretcher"
+     },
+     {
+      "category": "Trainer",
+      "set": "SVI",
+      "number": "186",
+      "qty": 1,
+      "name": "Pokégear 3.0"
+     },
+     {
+      "category": "Trainer",
+      "set": "CRI",
+      "number": "80",
+      "qty": 3,
+      "name": "Prism Tower"
+     },
+     {
+      "category": "Energy",
+      "set": "POR",
+      "number": "88",
+      "qty": 4,
+      "name": "Telepathic Psychic Energy"
+     },
+     {
+      "category": "Energy",
+      "set": "MEE",
+      "number": "13",
+      "qty": 2,
+      "name": "Psychic Energy"
+     },
+     {
+      "category": "Energy",
+      "set": "TWM",
+      "number": "167",
+      "qty": 1,
+      "name": "Legacy Energy"
+     }
+    ]
+   }
+  },
+  {
    "rank": 13,
    "icons": [
     "https://r2.limitlesstcg.net/pokemon/gen9/honchkrow.png",
@@ -2352,13 +2303,13 @@
    ],
    "deckUrl": "https://limitlesstcg.com/decks/356",
    "name": "Rocket's Honchkrow",
-   "points": 73,
-   "share": "1.24%",
+   "points": 130,
+   "share": "1.47%",
    "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31737",
+    "url": "https://limitlesstcg.com/decks/list/27485",
     "title": "Rocket's Honchkrow",
-    "tournament": "LAIC",
-    "player": "Arun Ejupi",
+    "tournament": "Chiba",
+    "player": "Joshua Smart",
     "cards": [
      {
       "category": "Pokémon",
@@ -2398,16 +2349,16 @@
      {
       "category": "Trainer",
       "set": "DRI",
-      "number": "177",
+      "number": "170",
       "qty": 4,
-      "name": "Team Rocket's Proton"
+      "name": "Team Rocket's Archer"
      },
      {
       "category": "Trainer",
       "set": "DRI",
-      "number": "174",
+      "number": "171",
       "qty": 4,
-      "name": "Team Rocket's Giovanni"
+      "name": "Team Rocket's Ariana"
      },
      {
       "category": "Trainer",
@@ -2419,16 +2370,16 @@
      {
       "category": "Trainer",
       "set": "DRI",
-      "number": "170",
+      "number": "177",
       "qty": 4,
-      "name": "Team Rocket's Archer"
+      "name": "Team Rocket's Proton"
      },
      {
       "category": "Trainer",
       "set": "DRI",
-      "number": "171",
+      "number": "174",
       "qty": 4,
-      "name": "Team Rocket's Ariana"
+      "name": "Team Rocket's Giovanni"
      },
      {
       "category": "Trainer",
@@ -2460,6 +2411,13 @@
      },
      {
       "category": "Trainer",
+      "set": "MEG",
+      "number": "131",
+      "qty": 1,
+      "name": "Ultra Ball"
+     },
+     {
+      "category": "Trainer",
       "set": "SSP",
       "number": "183",
       "qty": 1,
@@ -2469,7 +2427,7 @@
       "category": "Trainer",
       "set": "WHT",
       "number": "80",
-      "qty": 2,
+      "qty": 1,
       "name": "Brave Bangle"
      },
      {
@@ -2499,224 +2457,30 @@
   {
    "rank": 14,
    "icons": [
-    "https://r2.limitlesstcg.net/pokemon/gen9/talonflame.png",
-    "https://r2.limitlesstcg.net/pokemon/gen9/dusknoir.png"
-   ],
-   "deckUrl": "https://limitlesstcg.com/decks/382",
-   "name": "Talonflame Dusknoir",
-   "points": 67,
-   "share": "1.14%",
-   "reference": {
-    "url": "https://limitlesstcg.com/decks/list/31747",
-    "title": "Talonflame Dusknoir",
-    "tournament": "LAIC",
-    "player": "Kevin Kral",
-    "cards": [
-     {
-      "category": "Pokémon",
-      "set": "PRE",
-      "number": "35",
-      "qty": 4,
-      "name": "Duskull"
-     },
-     {
-      "category": "Pokémon",
-      "set": "PRE",
-      "number": "36",
-      "qty": 3,
-      "name": "Dusclops"
-     },
-     {
-      "category": "Pokémon",
-      "set": "PRE",
-      "number": "37",
-      "qty": 4,
-      "name": "Dusknoir"
-     },
-     {
-      "category": "Pokémon",
-      "set": "MEG",
-      "number": "104",
-      "qty": 4,
-      "name": "Mega Kangaskhan ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "DLR",
-      "number": "88",
-      "qty": 3,
-      "name": "Talonflame ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "SSP",
-      "number": "76",
-      "qty": 3,
-      "name": "Latias ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "POR",
-      "number": "62",
-      "qty": 2,
-      "name": "Meowth ex"
-     },
-     {
-      "category": "Pokémon",
-      "set": "TWM",
-      "number": "141",
-      "qty": 1,
-      "name": "Bloodmoon Ursaluna ex"
-     },
-     {
-      "category": "Trainer",
-      "set": "WHT",
-      "number": "84",
-      "qty": 4,
-      "name": "Hilda"
-     },
-     {
-      "category": "Trainer",
-      "set": "PFL",
-      "number": "87",
-      "qty": 3,
-      "name": "Dawn"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "114",
-      "qty": 2,
-      "name": "Boss's Orders"
-     },
-     {
-      "category": "Trainer",
-      "set": "SSP",
-      "number": "170",
-      "qty": 1,
-      "name": "Cyrano"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "119",
-      "qty": 1,
-      "name": "Lillie's Determination"
-     },
-     {
-      "category": "Trainer",
-      "set": "POR",
-      "number": "76",
-      "qty": 1,
-      "name": "Judge"
-     },
-     {
-      "category": "Trainer",
-      "set": "JTG",
-      "number": "143",
-      "qty": 1,
-      "name": "Black Belt's Training"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "131",
-      "qty": 4,
-      "name": "Ultra Ball"
-     },
-     {
-      "category": "Trainer",
-      "set": "SSP",
-      "number": "175",
-      "qty": 4,
-      "name": "Dusk Ball"
-     },
-     {
-      "category": "Trainer",
-      "set": "TEF",
-      "number": "144",
-      "qty": 3,
-      "name": "Buddy-Buddy Poffin"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "125",
-      "qty": 3,
-      "name": "Rare Candy"
-     },
-     {
-      "category": "Trainer",
-      "set": "CRI",
-      "number": "82",
-      "qty": 1,
-      "name": "Special Red Card"
-     },
-     {
-      "category": "Trainer",
-      "set": "MEG",
-      "number": "130",
-      "qty": 1,
-      "name": "Switch"
-     },
-     {
-      "category": "Trainer",
-      "set": "TWM",
-      "number": "153",
-      "qty": 1,
-      "name": "Jamming Tower"
-     },
-     {
-      "category": "Trainer",
-      "set": "SSP",
-      "number": "177",
-      "qty": 1,
-      "name": "Gravity Mountain"
-     },
-     {
-      "category": "Energy",
-      "set": "WHT",
-      "number": "86",
-      "qty": 4,
-      "name": "Ignition Energy"
-     },
-     {
-      "category": "Energy",
-      "set": "TEF",
-      "number": "162",
-      "qty": 1,
-      "name": "Neo Upper Energy"
-     }
-    ]
-   }
-  },
-  {
-   "rank": 15,
-   "icons": [
     "https://r2.limitlesstcg.net/pokemon/gen9/sharpedo-mega.png"
    ],
    "deckUrl": "https://limitlesstcg.com/decks/354",
    "name": "Mega Sharpedo ex",
-   "points": 65,
-   "share": "1.10%",
+   "points": 123,
+   "share": "1.39%",
    "reference": {
-    "url": "https://limitlesstcg.com/decks/list/29683",
+    "url": "https://limitlesstcg.com/decks/list/30235",
     "title": "Sharpedo Toxtricity",
-    "tournament": "LAIC",
-    "player": "Joshua Vanoverschelde",
+    "tournament": "Chiba",
+    "player": "Justin Stites",
     "cards": [
      {
       "category": "Pokémon",
       "set": "PFL",
       "number": "60",
-      "qty": 4,
+      "qty": 3,
       "name": "Carvanha"
      },
      {
       "category": "Pokémon",
       "set": "PFL",
       "number": "61",
-      "qty": 3,
+      "qty": 4,
       "name": "Mega Sharpedo ex"
      },
      {
@@ -2756,13 +2520,6 @@
      },
      {
       "category": "Pokémon",
-      "set": "MEG",
-      "number": "88",
-      "qty": 1,
-      "name": "Yveltal"
-     },
-     {
-      "category": "Pokémon",
       "set": "ASC",
       "number": "142",
       "qty": 1,
@@ -2784,17 +2541,17 @@
      },
      {
       "category": "Trainer",
-      "set": "DRI",
-      "number": "176",
-      "qty": 2,
-      "name": "Team Rocket's Petrel"
+      "set": "POR",
+      "number": "76",
+      "qty": 3,
+      "name": "Judge"
      },
      {
       "category": "Trainer",
-      "set": "POR",
-      "number": "76",
-      "qty": 2,
-      "name": "Judge"
+      "set": "DRI",
+      "number": "176",
+      "qty": 1,
+      "name": "Team Rocket's Petrel"
      },
      {
       "category": "Trainer",
@@ -2805,6 +2562,13 @@
      },
      {
       "category": "Trainer",
+      "set": "POR",
+      "number": "81",
+      "qty": 4,
+      "name": "Poké Pad"
+     },
+     {
+      "category": "Trainer",
       "set": "MEG",
       "number": "131",
       "qty": 4,
@@ -2812,24 +2576,10 @@
      },
      {
       "category": "Trainer",
-      "set": "POR",
-      "number": "81",
-      "qty": 3,
-      "name": "Poké Pad"
-     },
-     {
-      "category": "Trainer",
       "set": "TWM",
       "number": "165",
       "qty": 1,
       "name": "Unfair Stamp"
-     },
-     {
-      "category": "Trainer",
-      "set": "ASC",
-      "number": "196",
-      "qty": 1,
-      "name": "Night Stretcher"
      },
      {
       "category": "Trainer",
@@ -2842,7 +2592,7 @@
       "category": "Trainer",
       "set": "DRI",
       "number": "180",
-      "qty": 3,
+      "qty": 4,
       "name": "Team Rocket's Watchtower"
      },
      {
@@ -2851,6 +2601,206 @@
       "number": "15",
       "qty": 9,
       "name": "Darkness Energy"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 15,
+   "icons": [
+    "https://r2.limitlesstcg.net/pokemon/gen9/lopunny-mega.png"
+   ],
+   "deckUrl": "https://limitlesstcg.com/decks/353",
+   "name": "Mega Lopunny ex",
+   "points": 96,
+   "share": "1.09%",
+   "reference": {
+    "url": "https://limitlesstcg.com/decks/list/32055",
+    "title": "Lopunny Dusknoir",
+    "tournament": "Chiba",
+    "player": "Chris Gray",
+    "cards": [
+     {
+      "category": "Pokémon",
+      "set": "PRE",
+      "number": "35",
+      "qty": 3,
+      "name": "Duskull"
+     },
+     {
+      "category": "Pokémon",
+      "set": "PRE",
+      "number": "36",
+      "qty": 2,
+      "name": "Dusclops"
+     },
+     {
+      "category": "Pokémon",
+      "set": "PRE",
+      "number": "37",
+      "qty": 3,
+      "name": "Dusknoir"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TEF",
+      "number": "68",
+      "qty": 2,
+      "name": "Bronzor"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TEF",
+      "number": "69",
+      "qty": 2,
+      "name": "Bronzong"
+     },
+     {
+      "category": "Pokémon",
+      "set": "PFL",
+      "number": "83",
+      "qty": 2,
+      "name": "Buneary"
+     },
+     {
+      "category": "Pokémon",
+      "set": "PFL",
+      "number": "84",
+      "qty": 2,
+      "name": "Mega Lopunny ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "MEG",
+      "number": "104",
+      "qty": 2,
+      "name": "Mega Kangaskhan ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "SSP",
+      "number": "76",
+      "qty": 2,
+      "name": "Latias ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "TWM",
+      "number": "141",
+      "qty": 1,
+      "name": "Bloodmoon Ursaluna ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "30C",
+      "number": "66",
+      "qty": 1,
+      "name": "Mew ex"
+     },
+     {
+      "category": "Pokémon",
+      "set": "POR",
+      "number": "62",
+      "qty": 1,
+      "name": "Meowth ex"
+     },
+     {
+      "category": "Trainer",
+      "set": "WHT",
+      "number": "84",
+      "qty": 4,
+      "name": "Hilda"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "119",
+      "qty": 4,
+      "name": "Lillie's Determination"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "114",
+      "qty": 3,
+      "name": "Boss's Orders"
+     },
+     {
+      "category": "Trainer",
+      "set": "TEF",
+      "number": "160",
+      "qty": 1,
+      "name": "Salvatore"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "132",
+      "qty": 1,
+      "name": "Wally's Compassion"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "131",
+      "qty": 4,
+      "name": "Ultra Ball"
+     },
+     {
+      "category": "Trainer",
+      "set": "POR",
+      "number": "81",
+      "qty": 4,
+      "name": "Poké Pad"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "130",
+      "qty": 4,
+      "name": "Switch"
+     },
+     {
+      "category": "Trainer",
+      "set": "MEG",
+      "number": "125",
+      "qty": 3,
+      "name": "Rare Candy"
+     },
+     {
+      "category": "Trainer",
+      "set": "CRI",
+      "number": "82",
+      "qty": 1,
+      "name": "Special Red Card"
+     },
+     {
+      "category": "Trainer",
+      "set": "TWM",
+      "number": "153",
+      "qty": 2,
+      "name": "Jamming Tower"
+     },
+     {
+      "category": "Energy",
+      "set": "POR",
+      "number": "88",
+      "qty": 4,
+      "name": "Telepathic Psychic Energy"
+     },
+     {
+      "category": "Energy",
+      "set": "SSP",
+      "number": "191",
+      "qty": 1,
+      "name": "Enriching Energy"
+     },
+     {
+      "category": "Energy",
+      "set": "MEE",
+      "number": "13",
+      "qty": 1,
+      "name": "Psychic Energy"
      }
     ]
    }
