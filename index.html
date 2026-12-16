@@ -837,6 +837,18 @@ $('#importBtn').onclick = async () => {
   $('#ioMsg').innerHTML = '<span class="spin"></span> Importando…';
   try {
     const { resolved, failures } = await importDeck(text);
+    if (!resolved.length) {
+      $('#ioMsg').textContent = 'Nenhuma carta reconhecida. Baralho preservado.' +
+        (failures.length ? '\n- ' + failures.join('\n- ') : '');
+      return;
+    }
+    if (failures.length && !window.confirm(
+      resolved.length + ' linha(s) reconhecida(s), ' + failures.length +
+      ' com problemas. Substituir o baralho apenas pelas cartas reconhecidas?'
+    )) {
+      $('#ioMsg').textContent = 'Importação cancelada. Baralho preservado.\n- ' + failures.join('\n- ');
+      return;
+    }
     deck.clear();
     for (const r of resolved) {
       const prev = deck.get(r.card.id);
