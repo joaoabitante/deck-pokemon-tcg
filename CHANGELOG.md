@@ -5,6 +5,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/), versionamento Se
 ## [Não publicado]
 
 ### Corrigido
+- Rejeitar quantidades inválidas antes de substituir o baralho.
 - Preservar o baralho em importações inválidas e confirmar as parciais.
 
 ## [1.0.0] — 2026-07-15

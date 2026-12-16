@@ -773,6 +773,10 @@ async function exportDeck() {
 
 // Aceita: "4 Iono PAL 185" | "8 Basic {P} Psychic Energy SVE 5" |
 // "4 Grass Energy" (energia básica sem set -> resolve no set SVE).
+function validImportQuantity(qty) {
+  return Number.isSafeInteger(qty) && qty > 0;
+}
+
 async function importDeck(text) {
   const { byAbbrev } = await ensureAbbrevMaps();
   const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
@@ -781,10 +785,15 @@ async function importDeck(text) {
 
   for (const raw of lines) {
     if (/^(pok[eé]mon|trainer|energy)\s*[:：]/i.test(raw)) continue;
+    const qty = Number(raw.split(/\s+/, 1)[0]);
+    if (!validImportQuantity(qty)) {
+      failures.push(`Quantidade inválida: "${raw}". Use um inteiro positivo.`);
+      continue;
+    }
     let m = raw.match(/^(\d+)\s+(.+?)\s+([A-Za-z][A-Za-z0-9-]{1,5})\s+(\d+[a-zA-Z]*)$/);
-    if (m) { wanted.push({ qty: +m[1], name: m[2], setAb: m[3].toUpperCase(), num: m[4], raw }); continue; }
+    if (m) { wanted.push({ qty, name: m[2], setAb: m[3].toUpperCase(), num: m[4], raw }); continue; }
     m = raw.match(/^(\d+)\s+(?:Basic\s+)?(?:\{[A-Z]\}\s+)?((?:Grass|Fire|Water|Lightning|Psychic|Fighting|Darkness|Metal|Fairy)\s+Energy)$/i);
-    if (m) { wanted.push({ qty: +m[1], name: m[2], setAb: 'SVE', num: null, raw }); continue; }
+    if (m) { wanted.push({ qty, name: m[2], setAb: 'SVE', num: null, raw }); continue; }
     failures.push(`Linha não reconhecida: "${raw}"`);
   }
 
@@ -1015,6 +1024,10 @@ function runTests() {
   });
   const cfg = { STANDARD_MARKS: ['H', 'I', 'J'] };
   const fill = (n, over = {}) => ({ card: mk(over), qty: n });
+
+  t('importação aceita quantidade positiva', validImportQuantity(2));
+  t('importação rejeita zero, frações e inteiros imprecisos',
+    [0, -1, 0.5, Number.MAX_SAFE_INTEGER + 1].every(q => !validImportQuantity(q)));
 
   // 60 exatas, tudo legal
   let v = validateDeck([
