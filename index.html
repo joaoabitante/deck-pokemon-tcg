@@ -207,8 +207,8 @@ footer a{color:var(--fg-dim)}
       <button id="copyBtn">Copiar</button>
       <button id="importBtn" class="primary">Importar texto abaixo</button>
     </div>
-    <textarea id="ioText" spellcheck="false" placeholder="Cole aqui uma lista para importar, ou clique em Exportar."></textarea>
-    <p id="ioMsg"></p>
+    <textarea id="ioText" aria-label="Lista de cartas para importar ou exportar" spellcheck="false" placeholder="Cole aqui uma lista para importar, ou clique em Exportar."></textarea>
+    <p id="ioMsg" role="status"></p>
   </div>
 </section>
 </main>
@@ -779,22 +779,25 @@ function validImportQuantity(qty) {
 
 async function importDeck(text) {
   const { byAbbrev } = await ensureAbbrevMaps();
-  const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  const lines = text.split(/\r?\n/);
   const wanted = [];   // {qty, name, setAb, num, raw}
   const failures = [];
 
-  for (const raw of lines) {
+  for (const [i, line] of lines.entries()) {
+    const raw = line.trim();
+    if (!raw) continue;
+    const prefix = `Linha ${i + 1} · `;
     if (/^(pok[eé]mon|trainer|energy)\s*[:：]/i.test(raw)) continue;
     const qty = Number(raw.split(/\s+/, 1)[0]);
     if (!validImportQuantity(qty)) {
-      failures.push(`Quantidade inválida: "${raw}". Use um inteiro positivo.`);
+      failures.push(prefix + `Quantidade inválida: "${raw}". Use um inteiro positivo.`);
       continue;
     }
     let m = raw.match(/^(\d+)\s+(.+?)\s+([A-Za-z][A-Za-z0-9-]{1,5})\s+(\d+[a-zA-Z]*)$/);
-    if (m) { wanted.push({ qty, name: m[2], setAb: m[3].toUpperCase(), num: m[4], raw }); continue; }
+    if (m) { wanted.push({ qty, name: m[2], setAb: m[3].toUpperCase(), num: m[4], raw, prefix }); continue; }
     m = raw.match(/^(\d+)\s+(?:Basic\s+)?(?:\{[A-Z]\}\s+)?((?:Grass|Fire|Water|Lightning|Psychic|Fighting|Darkness|Metal|Fairy)\s+Energy)$/i);
-    if (m) { wanted.push({ qty, name: m[2], setAb: 'SVE', num: null, raw }); continue; }
-    failures.push(`Linha não reconhecida: "${raw}"`);
+    if (m) { wanted.push({ qty, name: m[2], setAb: 'SVE', num: null, raw, prefix }); continue; }
+    failures.push(prefix + `Formato não reconhecido: "${raw}"`);
   }
 
   const resolved = [];
@@ -823,7 +826,7 @@ async function importDeck(text) {
       } catch { /* segue para failures */ }
     }
     if (card) resolved.push({ card, qty: w.qty });
-    else failures.push(`Carta não encontrada: "${w.raw}"`);
+    else failures.push(w.prefix + `Carta não encontrada: "${w.raw}"`);
   }
 
   return { resolved, failures };
@@ -853,7 +856,8 @@ $('#importBtn').onclick = async () => {
     }
     if (failures.length && !window.confirm(
       resolved.length + ' linha(s) reconhecida(s), ' + failures.length +
-      ' com problemas. Substituir o baralho apenas pelas cartas reconhecidas?'
+      ' com problemas.\n' + failures.slice(0, 4).join('\n') +
+      '\nSubstituir o baralho apenas pelas cartas reconhecidas? Cancele para corrigir a lista.'
     )) {
       $('#ioMsg').textContent = 'Importação cancelada. Baralho preservado.\n- ' + failures.join('\n- ');
       return;
