@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/), versionamento SemVer.
 
+## 2026-12-29 · Documentação interna
+
+- O `AGENTS.md` orienta a distinguir resultados verificados, hipóteses e pendências nas respostas ao usuário.
+
 ## [Não publicado]
 
 - Lista linhas com erro antes de aceitar uma importação parcial.
